@@ -75,7 +75,7 @@ h1 { margin: 0; font-size: clamp(48px, 7vw, 82px); line-height: 1.04; letter-spa
 .art-label { position: absolute; top: 16px; left: 16px; color: #777b72; font-size: 8px; letter-spacing: 1.3px; }
 .art-symbol { font-family: var(--serif); font-size: 90px; color: #9aa591; transition: transform .5s ease; }
 .project-card:hover .art-symbol { transform: rotate(25deg) scale(1.1); }
-.art-two .art-symbol { color: #b6a997; }
+.art-two .art-symbol { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; color: #b6a997; }
 .art-three .art-symbol { color: #929ba5; }
 .project-meta { display: flex; justify-content: space-between; margin-top: 17px; color: #999b94; font-size: 8px; letter-spacing: 1.2px; }
 .project-card h3 { margin: 10px 0 7px; font-size: 17px; letter-spacing: -.4px; }
